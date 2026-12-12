@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-12",
+    "title": "NHL Rundown, Dec 12",
+    "published": "Sat, 12 Dec 2026 04:08:28 -0600"
+  },
+  {
     "date": "2026-12-11",
     "title": "NHL Rundown, Dec 11",
     "published": "Fri, 11 Dec 2026 04:07:55 -0600"
@@ -63,10 +68,5 @@
     "date": "2026-11-29",
     "title": "NHL Rundown, Nov 29",
     "published": "Sun, 29 Nov 2026 04:09:11 -0600"
-  },
-  {
-    "date": "2026-11-28",
-    "title": "NHL Rundown, Nov 28",
-    "published": "Sat, 28 Nov 2026 04:08:45 -0600"
   }
 ]
